@@ -1,0 +1,8 @@
+{
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/soufazri-wq/cheque-postal/releases/latest/download/Cheque-Postal.apk",
+  "notes": "أول إصدار عام: تعبئة الصك البريدي CCP بالمستفيد والمبلغ بالدينار أو السنتيم يتحول لحروف عربية وفرنسية، والمكان والتاريخ، ومعاينة فوق صورة الصك، وطباعة على الصك الأصلي أو ورقة كاملة وPDF. دون إعلانات، والتوقيع بيدك.",
+  "apkSize": 468977,
+  "apkSha256": "9ba0ca5f583a86cde18c4cf9297979588012b131136f47891fe398d6a20933bb"
+}
